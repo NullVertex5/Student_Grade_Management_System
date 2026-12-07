@@ -25,9 +25,9 @@ This project helps manage student information, calculate academic results, and a
 Student-Grade-Management-System/                                    
 │                                 
 ├── index.html          
-├── style.css                         
+├── Readme.md                         
 ├── script.js            
-└── README.md           
+└── style.css           
 
 ## 🎯 Grading System
 
